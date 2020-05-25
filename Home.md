@@ -1,0 +1,2 @@
+Welcome to the Final-project-IAU wiki!
+Very First game created by me. Tons of hours are spent to build this game. Millions of bugs fixed. The main purpose of this game to avoid enemies that spawn every time you level up in the game. The more you stay, the more difficult it becomes. On the 10th level, you are going to meet the boss. Try to survive
